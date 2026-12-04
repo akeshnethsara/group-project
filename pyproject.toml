@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prof-assistant-ibrahim-musa"
+version = "0.1.0"
+description = "A CLI professor assistant for generating exams from a question bank"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "Ibrahim Musa" }
+]
+dependencies = []
+
+[project.scripts]
+prof-assistant = "unipro:main"
+
+[tool.setuptools]
+py-modules = ["unipro", "Ibrahim_Musa"]
